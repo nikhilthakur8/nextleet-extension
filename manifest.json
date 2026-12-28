@@ -1,8 +1,15 @@
 {
 	"manifest_version": 3,
-	"name": "NextLeet Sync",
-	"description": "Bring your solved LeetCode questions into NextLeet.",
-	"version": "1.1.0",
+	"name": "NextLeet Sync for LeetCode",
+	"short_name": "NextLeet Sync",
+	"description": "Import your solved LeetCode questions into NextLeet and see your progress for each company.",
+	"version": "1.2.0",
+	"icons": {
+		"16": "icons/icon-16.png",
+		"32": "icons/icon-32.png",
+		"48": "icons/icon-48.png",
+		"128": "icons/icon-128.png"
+	},
 	"minimum_chrome_version": "110",
 	"background": {
 		"service_worker": "background.js"
