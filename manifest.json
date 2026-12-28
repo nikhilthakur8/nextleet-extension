@@ -4,9 +4,16 @@
 	"description": "Bring your solved LeetCode questions into NextLeet.",
 	"version": "1.0.0",
 	"minimum_chrome_version": "110",
-	"background": { "service_worker": "background.js" },
-	"host_permissions": ["https://leetcode.com/*"],
+	"background": {
+		"service_worker": "background.js"
+	},
+	"host_permissions": [
+		"https://leetcode.com/*"
+	],
 	"externally_connectable": {
-		"matches": ["https://nextleet.com/*", "http://localhost:5173/*"]
-	}
+		"matches": [
+			"https://nextleet.com/*"
+		]
+	},
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2u80uwlf6q3iMb7jHsIPWQIrNIA1titrInyQhw/V5clAQMhbSyrAJY8raB7fKt9Q2vqa4qMbZInBqfWiQmHBMSIdmHL0Tp5Jo6uYL4cVR1/UkPaa1X1iXEeOaQ0Ds1llVXF1rlnC0fbdXNf6UZaMW9drZO1porl+fHlBhSzqrw5yzOjUhsEyLpy4EhuPO3I0O/wOG6v54on6bMweuWtFujlAgbq2OoYOe19oK3+vRftNqzCuWKPBBU7RXSgBkyfvKZC1qPb4CegKANnp+1M79j44jmWikO3tgaMElAm6Nkv63k8EiHxFbTbyQU/kKTVfhYPeQWx79+ypzas1oGoI9wIDAQAB"
 }
