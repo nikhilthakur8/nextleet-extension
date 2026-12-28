@@ -37,7 +37,7 @@ Never ask me for a password, and don't change any browser settings yourself.
 
 ## What it can access
 
-- It reads your question list and username from `leetcode.com`, and only when you click Import on NextLeet.
+- It reads your solved questions, their dates and your username from `leetcode.com`, and only when you click Import on NextLeet.
 - It never reads your password or cookies, and it stores nothing.
 - Only `nextleet.com` can ask it for the list. NextLeet shows you what it found before saving it.
 
